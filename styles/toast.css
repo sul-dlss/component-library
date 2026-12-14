@@ -13,3 +13,7 @@
 .bg-poppy-dark {
   background-color: var(--stanford-poppy-dark);
 }
+
+.bg-stanford-digital-blue {
+  background-color: var(--stanford-digital-blue);
+}
